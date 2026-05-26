@@ -9,4 +9,7 @@
     </small>
     </div>
 
-1. Enter the tile size and the overlap. Yolo uses a tile size of 640x640 pixels. A multiple of that would be convenient. A tile should at least contain multiple cells completly 
+1. Enter the tile size and the overlap. Yolo uses a tile size of 640x640 pixels. A multiple of that would be convenient. A tile should at least contain multiple cells completely, so that enough context is present for the network to learn. 
+1. Activate the ``Preview``-checkbox to visualize the tiles. **Note**: You might need to zoom into the image to see the grid correctly.
+1. The ``mode``-parameter decides what will be done at places where the tiles are partly outside of the image. ``constant`` will add a constant value for the outside pixels to the tile, for example 0. ``drop`` will remove tiles that do not fall entirely into the image.
+1. Once you selected the parameters, you can set the input and output folders and run the batch processing.
