@@ -1,0 +1,25 @@
+1. You need to have conda installed on your machine. We recommend the miniconda version.
+1. Open a conda prompt.
+1. Create a conda environment with python 3.11 installed inside.
+
+    ```create -y -n babesia python=3.11```
+
+    and activate the environment:
+
+    ```conda activate babesia```
+
+1. Install napari
+
+    ```pip install napari```
+
+1. Download the source code of the project from the github repository. ON the main page click onto the green button ``code`` and select ``Download Zip``
+1. Unzip the archive into a folder of your choice.
+1. In the anaconda shell change the current directory to the newly downloaded project folder.
+  
+    ```|cd D:\my\path\piroplasma-main```
+
+1. Install the code from the local folder with pip
+
+    ```pip install .```
+
+You can now run napari and you should find the two plugins ``Napari Tiler`` and ``Simple Annotate`` under the ``plugins``-menu
