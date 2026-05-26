@@ -50,3 +50,4 @@
     - z: activate the ``Move``-tool
     - r: activate the ``Rectangle``-tool 
 
+The class and bounding box information will be written into text-files in the input folder.
