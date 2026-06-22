@@ -10,7 +10,7 @@
 
 1. Install napari
 
-    ```pip install napari```
+    ```pip install napari[all]```
 
 1. Download the source code of the project from the github repository. ON the main page click onto the green button ``code`` and select ``Download Zip``
 1. Unzip the archive into a folder of your choice.
