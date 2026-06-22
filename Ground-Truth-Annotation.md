@@ -50,4 +50,5 @@
     - z: activate the ``Move``-tool
     - r: activate the ``Rectangle``-tool 
 3. After drawing a bounding box, you can press ``s``. This will activate the  ``selection tool`` and select the current bounding box. You can move the handles to adjust the sides of the box.
+
 The class and bounding box information will be written into text-files in the input folder.
