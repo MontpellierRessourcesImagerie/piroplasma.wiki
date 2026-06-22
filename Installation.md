@@ -2,7 +2,7 @@
 1. Open a conda prompt.
 1. Create a conda environment with python 3.11 installed inside.
 
-    ```create -y -n babesia python=3.11```
+    ```conda create -y -n babesia python=3.11```
 
     and activate the environment:
 
