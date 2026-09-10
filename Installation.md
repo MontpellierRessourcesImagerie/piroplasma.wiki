@@ -33,7 +33,7 @@
 
     ```pip install .```
 
-## With Git
+## With git
 
 1. Install [git](https://git-scm.com/install/) if you do not already have it.
 1. You need to have conda installed on your machine. We recommend the miniconda version.
