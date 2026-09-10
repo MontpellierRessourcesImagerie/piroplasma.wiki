@@ -36,7 +36,7 @@
 ## With Git
 
 1. Install [git](https://git-scm.com/install/) if you do not already have it.
-1. 1. You need to have conda installed on your machine. We recommend the miniconda version.
+1. You need to have conda installed on your machine. We recommend the miniconda version.
 1. Open a conda prompt.
 1. Create a conda environment with python 3.11 installed inside.
 
