@@ -58,6 +58,6 @@
 
     ```pip uninstall napari-simpleannotate```
 
-    ```pip install pip install https://github.com/MontpellierRessourcesImagerie/napari-simpleannotate.git```
+    ```pip install https://github.com/MontpellierRessourcesImagerie/napari-simpleannotate.git```
 
 You can now run napari and you should find the two plugins ``Napari Tiler`` and ``Simple Annotate`` under the ``plugins``-menu
