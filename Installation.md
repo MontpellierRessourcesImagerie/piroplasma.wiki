@@ -56,3 +56,12 @@
 
 
 You can now run napari and you should find the two plugins ``Napari Tiler`` and ``Simple Annotate`` under the ``plugins``-menu
+
+## Napari .bat 
+
+Save the following lines into a file ``napari.bat``. 
+
+```cmd 
+echo off
+call cmd /k "%CONDA_BAT% activate babesia && python -m napari"
+```
