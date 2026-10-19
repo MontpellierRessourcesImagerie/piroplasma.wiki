@@ -52,7 +52,7 @@
 
 1. Install the plugin via pip:
 
-    ```pip install pip install git+https://github.com/MontpellierRessourcesImagerie/piroplasma.git```
+    ```pip install git+https://github.com/MontpellierRessourcesImagerie/piroplasma.git```
 
 1. Update Simple Annotate via pip:
 
